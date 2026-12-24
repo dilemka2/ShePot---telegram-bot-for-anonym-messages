@@ -1,6 +1,6 @@
 <div align="center">
 
-# 💌 HushNote
+# 💌 ShePot
 
 **Anonymous postcards in Telegram. Say it quietly 🤫**
 
