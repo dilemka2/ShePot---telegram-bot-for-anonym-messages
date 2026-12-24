@@ -1,4 +1,4 @@
-from . import block, fallback, letters, start
+from . import letters, menu
 
-# order matters: fallback must be last
-routers = (start.router, letters.router, block.router, fallback.router)
+# order matters: menu first, letters has the fallback
+routers = (menu.router, letters.router)
